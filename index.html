@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>التصحيح النموذجي مع سلم التنقيط | الأستاذ نوفل</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #2c3e50; --accent-hist: #c0392b; --accent-geo: #27ae60; --point-color: #d35400; }
+        body { font-family: 'Cairo', sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; }
+        .container { max-width: 900px; margin: auto; }
+        .solution-paper { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border: 1px solid #ddd; }
+        .header-solution { background: var(--primary); color: white; padding: 20px; text-align: center; border-radius: 10px; margin-bottom: 20px; }
+        
+        .section-title { background: #eee; padding: 10px 20px; border-right: 5px solid var(--primary); font-weight: bold; margin-top: 30px; display: flex; justify-content: space-between; }
+        .hist-border { border-right-color: var(--accent-hist); color: var(--accent-hist); }
+        .geo-border { border-right-color: var(--accent-geo); color: var(--accent-geo); }
+        
+        .points-badge { background: var(--point-color); color: white; padding: 2px 10px; border-radius: 20px; font-size: 0.9rem; }
+        .item-point { color: var(--point-color); font-weight: bold; font-size: 0.9rem; }
+        
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+        th { background: #f8f9fa; }
+        
+        .term-item { margin-bottom: 10px; padding: 5px; border-bottom: 1px dashed #eee; }
+        .footer { text-align: center; margin-top: 30px; font-weight: bold; color: var(--primary); }
+        .download-btn { background: #e67e22; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div style="text-align: center;">
+        <button class="download-btn" onclick="generatePDF()">📥 تحميل الحل مع سلم التنقيط (PDF)</button>
+    </div>
+
+    <div id="solution-content" class="solution-paper">
+        <div class="header-solution">
+            <h2>شبكة التصحيح النموذجي وسلم التنقيط</h2>
+            <p>المادة: التاريخ والجغرافيا | بكالوريا 2026</p>
+        </div>
+
+        <div class="section-title hist-border">
+            <span>أولاً: مادة التاريخ</span>
+            <span class="points-badge">10 نقاط</span>
+        </div>
+
+        <h4>1. المصطلحات <span class="item-point">(1 ن لكل مصطلح)</span></h4>
+        <div class="term-item"><b>القطبية الثنائية:</b> نظام دولي (0.25) برز بعد 1945 (0.25) بقيادة USA و USSR (0.25) المتصارعين (0.25).</div>
+        <div class="term-item"><b>مبدأ ترومان:</b> مساعدات مالية أمريكية (0.5) وجهت لليونان وتركيا (0.25) لمواجهة الزحف الشيوعي (0.25).</div>
+        <div class="term-item"><b>حلف وارسو:</b> تكتل عسكري شرقي (0.5) تأسس 1955 (0.25) لمواجهة الأحلاف الغربية (0.25).</div>
+
+        <h4>2. الشخصيات <span class="item-point">(1 ن لكل شخصية: 0.25 للجنسية + 0.25 للمنصب + 0.5 لأهم الأعمال)</span></h4>
+        <table>
+            <tr>
+                <td><b>هاري ترومان:</b> أمريكي - رئيس - صاحب مشروع ترومان ومن أمر بقنبلة هيروشيما.</td>
+                <td><b>1 ن</b></td>
+            </tr>
+            <tr>
+                <td><b>أندريه جدانوف:</b> سوفياتي - قيادي - صاحب مبدأ جدانوف ومؤسس الكومنفورم.</td>
+                <td><b>1 ن</b></td>
+            </tr>
+            <tr>
+                <td><b>جورج مارشال:</b> أمريكي - وزير خارجية - صاحب مشروع إعادة إعمار أوروبا (مارشال).</td>
+                <td><b>1 ن</b></td>
+            </tr>
+        </table>
+
+        <h4>3. المقال التاريخي <span class="item-point">(4 نقاط)</span></h4>
+        <ul>
+            <li><b>المقدمة:</b> تمهيد وظيفي + طرح الإشكال <span class="item-point">(0.5 ن)</span></li>
+            <li><b>العرض:</b> 
+                - معايير تشكل العالم (سياسية واقتصادية) <span class="item-point">(1.5 ن)</span><br>
+                - الاستراتيجيات الاقتصادية لكل معسكر <span class="item-point">(1.5 ن)</span>
+            </li>
+            <li><b>الخاتمة:</b> حيازة الموضوع (استنتاج منطقي) <span class="item-point">(0.5 ن)</span></li>
+        </ul>
+
+        <div class="section-title geo-border">
+            <span>ثانياً: مادة الجغرافيا</span>
+            <span class="points-badge">10 نقاط</span>
+        </div>
+
+        <h4>1. المصطلحات <span class="item-point">(1 ن لكل مصطلح)</span></h4>
+        <div class="term-item"><b>مؤشر التنمية (IDH):</b> مقياس احصائي (0.25) يتراوح بين 0-1 (0.25) يشمل الصحة والتعليم والدخل (0.5).</div>
+        <div class="term-item"><b>تبييض الأموال:</b> تحويل أموال غير شرعية (0.5) إلى استثمارات قانونية (0.5).</div>
+        <div class="term-item"><b>الدول الناشئة:</b> دول حققت قفزة اقتصادية سريعة (0.5) مثل مجموعة البريكس (0.5).</div>
+
+        <h4>2. الجدول <span class="item-point">(0.5 ن لكل معيار صحيح)</span></h4>
+        <table>
+            <tr>
+                <th>اقتصادية (1 ن)</th>
+                <th>اجتماعية (1 ن)</th>
+                <th>ثقافية (1 ن)</th>
+            </tr>
+            <tr>
+                <td>وضعية العملة<br>الناتج المحلي</td>
+                <td>متوسط العمر<br>حالة التغذية</td>
+                <td>نسبة الأمية<br>الإصدارات العلمية</td>
+            </tr>
+        </table>
+
+        <h4>3. المقال الجغرافي <span class="item-point">(4 نقاط)</span></h4>
+        <ul>
+            <li><b>المقدمة:</b> تعريف عالم الشمال والجنوب + طرح الإشكال <span class="item-point">(0.5 ن)</span></li>
+            <li><b>العرض:</b> 
+                - المعايير الاقتصادية للتصنيف <span class="item-point">(1.5 ن)</span><br>
+                - الأسباب التاريخية والسياسية للتخلف <span class="item-point">(1.5 ن)</span>
+            </li>
+            <li><b>الخاتمة:</b> آفاق الخروج من التبعية <span class="item-point">(0.5 ن)</span></li>
+        </ul>
+
+        <div class="footer">
+            بالتوفيق يا أبطال - الأستاذ نوفل
+        </div>
+    </div>
+</div>
+
+<script>
+    function generatePDF() {
+        const element = document.getElementById('solution-content');
+        const opt = {
+            margin: 0.2,
+            filename: 'Bareme_Tarik_Geo_Noufel.pdf',
+            image: { type: 'jpeg', quality: 0.98 },
+            html2canvas: { scale: 2 },
+            jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' }
+        };
+        html2pdf().set(opt).from(element).save();
+    }
+</script>
+
+</body>
+</html>
